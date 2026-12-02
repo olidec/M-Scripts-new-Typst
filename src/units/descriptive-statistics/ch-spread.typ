@@ -273,7 +273,10 @@
     all.
   + Range: unchanged at 42, since 35 is neither a new minimum nor a
     new maximum. Median: with $n = 13$ the median is the 7th value,
-    which is now 35 --- unchanged. IQR: barely moves. A single
+    which is now 35 --- unchanged. IQR: under the house convention
+    the new member becomes the median and is left out of both
+    halves, so $Q_1 = 15$, $Q_3 = 54.5$, and the IQR stays at 39.5;
+    under the other convention it shrinks by half a year. A single
     central member is nearly invisible to all three, which is a fair
     warning about how much these summaries discard.
 ]
@@ -551,12 +554,29 @@
   spread, because it is always $0$.
 
   So the signs must go. Two ways present themselves: take absolute
-  values, or square. Both are used. Squaring is the one that wins,
-  for a reason the previous chapter already exposed --- the mean is
-  the number that minimizes the sum of *squared* deviations, so
-  squares are the measure of distance for which the mean is the
-  natural center. Absolute values pair naturally with the median
-  instead.
+  values, or square. Both are used, and squaring is the one that
+  wins.
+]
+
+#only-theory[
+  #only-high[
+    The reason is one the previous chapter already exposed --- the
+    mean is the number that minimizes the sum of *squared*
+    deviations, so squares are the measure of distance for which the
+    mean is the natural center. Absolute values pair naturally with
+    the median instead.
+  ]
+  #only-basic[
+    The reason is that squares and the mean belong together. Of all
+    the numbers you could choose as a center, the mean is the one
+    whose total *squared* distance to the data is smallest. Check it
+    on Antonia: the squared deviations from her mean of 10 total
+    $2.5$, while from $9.5$ they total
+    $0^2 + 1.5^2 + (-0.5)^2 + 0.5^2 + 1^2 = 3.75$ --- and any other
+    center you try does worse than 10 as well. So squaring is the
+    measure of distance for which the mean is the natural center.
+    Absolute values pair naturally with the median instead.
+  ]
 ]
 
 #definition(title: "Variance and Standard Deviation")[
@@ -617,8 +637,8 @@
   and you want to estimate the spread of a larger population it was
   drawn from; dividing by the smaller number makes the estimate
   slightly larger, correcting a bias that would otherwise make
-  samples look more uniform than their populations. That belongs to
-  inferential statistics, and to a later unit.
+  samples look more uniform than their populations. That is the
+  business of inferential statistics, not of this unit.
 
   For Antonia, $sigma x approx 0.71$ while $S x approx 0.79$. The gap
   shrinks as $n$ grows, and for large datasets it hardly matters ---
@@ -794,12 +814,13 @@
   applying it anyway is a common and confident error.
 
   Take Club B, with mean 35 and standard deviation about 19.85. The
-  rule would predict that roughly 68% of members are aged between
-  15.2 and 54.9. In fact *every one of the twelve* is either 16 or
-  under, or 54 and over --- and the interval that is supposed to
-  contain two thirds of the club contains almost nobody. Check the
-  shape first; the rule is a consequence of the shape, not a property
-  of the standard deviation.
+  rule would predict that roughly 68% of members --- about eight of
+  the twelve --- are aged between 15.2 and 54.8. In fact only five
+  are: the two 16-year-olds and the three 54-year-olds, all huddled
+  at the edges of the interval. Nobody is within eighteen years of
+  the mean, which is exactly where a bell-shaped distribution keeps
+  most of its data. Check the shape first; the rule is a consequence
+  of the shape, not a property of the standard deviation.
 ]
 
 === Extension: The Bell Curve
@@ -858,14 +879,19 @@
   dataset resembles it. Always check the histogram first.
 ]
 
-#look-ahead(preview: [the normal distribution])[
-  The bell shape is not a coincidence, and neither are the numbers 68
-  and 95. There is a specific mathematical curve --- the normal
-  distribution --- that these histograms keep approximating, and
-  those percentages are areas under it. You will meet it properly in
-  a later unit, together with the reason why so many unrelated
-  quantities end up wearing the same shape. For now it is a rule of
-  thumb; later it becomes a theorem.
+// SPF only: GLF has no normal distribution in its Lehrplan (Y4 stops
+// at the binomial), so the promise below would be false there. The
+// extension section above already says what the curve is, so this
+// box only points forward.
+#only-high[
+  #look-ahead(preview: [the normal distribution])[
+    You will meet the normal distribution properly in a later unit,
+    together with the reason why so many unrelated quantities end up
+    wearing the same shape. The percentages in the picture then stop
+    being numbers to remember and become areas you can compute. For
+    now the 68/95 rule is a rule of thumb; later it becomes a
+    theorem.
+  ]
 ]
 
 == Doing It With a Calculator

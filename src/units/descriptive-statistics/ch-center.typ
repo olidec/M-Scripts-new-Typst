@@ -120,7 +120,7 @@
       $overline(x) = 120/7 approx 17.14$. Median: the 4th value,
       $18$. Mode: $13$.],
     [Sorted: $0.9, 1.2, 1.6, 1.6, 1.6, 1.6, 1.7, 3.8, 5.1, 100$.
-      Sum $= 118.6$, so $overline(x) = 11.86$. Median: mean of the
+      Sum $= 119.1$, so $overline(x) = 11.91$. Median: mean of the
       5th and 6th values, both $1.6$, so $1.6$. Mode: $1.6$.
 
       Worth pausing on: the mean is more than seven times the
@@ -436,9 +436,11 @@
     per month. #heuristic("work backwards from the goal")
 ]
 
-== Why These Two?
-
+// Whole section is SPF-only, heading included -- otherwise GLF gets
+// an empty section followed by a look-ahead about S(a).
 #only-high[
+  == Why These Two?
+
   It is reasonable to ask where the mean and the median come from ---
   whether they are two arbitrary conventions, or whether each is the
   right answer to some precise question. They are the second thing.
@@ -476,14 +478,16 @@
   chosen to make the median a single well-defined number.
 ]
 
-#look-ahead(preview: [variance and standard deviation])[
-  The quantity $S(a) = sum (x_i - overline(x))^2$ just introduced is
-  not going away. Its minimum value --- the total squared distance
-  from the data to its own mean --- is, after dividing by $n$,
-  precisely the definition of variance in the next chapter. So the
-  mean and the standard deviation are not two separate ideas that
-  happen to be used together: the standard deviation measures the
-  amount by which the mean fails to describe the data.
+#only-high[
+  #look-ahead(preview: [variance and standard deviation])[
+    The quantity $S(a) = sum (x_i - overline(x))^2$ just introduced is
+    not going away. Its minimum value --- the total squared distance
+    from the data to its own mean --- is, after dividing by $n$,
+    precisely the definition of variance in the next chapter. So the
+    mean and the standard deviation are not two separate ideas that
+    happen to be used together: the standard deviation measures the
+    amount by which the mean fails to describe the data.
+  ]
 ]
 
 == Doing It With a Calculator
