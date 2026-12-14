@@ -76,12 +76,16 @@
 == One Page
 
 #keybox(title: "The two definitions")[
-  $ integral f(x) dif x = F(x) + C
-    quad "where" quad F' = f $
+  $
+    integral f(x) dif x = F(x) + C
+    quad "where" quad F' = f
+  $
   — a *family of functions*, the antiderivatives of $f$.
 
-  $ integral_a^b f(x) dif x
-    = lim_(n -> oo) sum_(k = 1)^n f(x_k^*) dot Delta x $
+  $
+    integral_a^b f(x) dif x
+    = lim_(n -> oo) sum_(k = 1)^n f(x_k^*) dot Delta x
+  $
   — a *number*, the signed area between the graph and the axis.
 ]
 
@@ -99,12 +103,10 @@
     stroke: 0.5pt + luma(180),
     inset: 7pt,
     [$f(x)$], [$integral f dif x$], [$f(x)$], [$integral f dif x$],
-    [$x^n$, $n eq.not -1$], [$x^(n+1)/(n+1)$],
-    [$sin(x)$], [$-cos(x)$],
+    [$x^n$, $n eq.not -1$], [$x^(n+1)/(n+1)$], [$sin(x)$], [$-cos(x)$],
     [$1 slash x$], [$ln(abs(x))$], [$cos(x)$], [$sin(x)$],
     [$e^x$], [$e^x$], [$1 slash cos^2(x)$], [$tan(x)$],
-    [$b^x$], [$b^x slash ln(b)$], [$(f'(x)) slash (f(x))$],
-    [$ln(abs(f(x)))$],
+    [$b^x$], [$b^x slash ln(b)$], [$(f'(x)) slash (f(x))$], [$ln(abs(f(x)))$],
   ))
   Every entry needs $+ C$. Sums and constant multiples split as you
   would expect; products, quotients and compositions do not.
@@ -159,20 +161,16 @@
     [$integral_a^b f(x) dif x > 0$],
     [more of the region lies above the axis than below],
 
-    [$integral_a^b f(x) dif x = 0$],
-    [the parts above and below cancel exactly],
+    [$integral_a^b f(x) dif x = 0$], [the parts above and below cancel exactly],
 
-    [$F' = f$ and $F$ is increasing],
-    [$f$ is positive there],
+    [$F' = f$ and $F$ is increasing], [$f$ is positive there],
 
-    [$integral_a^b (f - g) dif x$],
-    [the area trapped between two curves],
+    [$integral_a^b (f - g) dif x$], [the area trapped between two curves],
 
     [$pi integral_a^b f^2 dif x$],
     [the volume swept out by rotating the region],
 
-    [$integral_1^(oo) f$ converges],
-    [an unbounded region with finite area],
+    [$integral_1^(oo) f$ converges], [an unbounded region with finite area],
   ))
 ]
 
@@ -270,8 +268,10 @@
       $V = pi integral_0^4 x dif x = pi [1/2 x^2]_0^4 = 8 pi$.],
     [*Areas, ch. 4.* They meet where $x^2 = 4 - x^2$, i.e.
       $x = plus.minus sqrt(2)$; between them $4 - x^2$ is upper:
-      $ integral_(-sqrt(2))^(sqrt(2)) (4 - 2 x^2) dif x
-        = (16 sqrt(2))/3 approx 7.54. $],
+      $
+        integral_(-sqrt(2))^(sqrt(2)) (4 - 2 x^2) dif x
+        = (16 sqrt(2))/3 approx 7.54.
+      $],
   )
 
   Part (b) makes the year's most examinable distinction concrete: the
@@ -279,13 +279,8 @@
   $23$ m to get there.
 ]
 
-== Examination Questions
+== Final Exam Questions
 
-#only-theory[
-  The three questions below were begun in last year's review chapter,
-  where only their differentiation parts could be answered. Here they
-  appear complete, as they were originally set.
-]
 
 #ex(
   difficulty: 3,
@@ -303,9 +298,7 @@
   #auto-parts(
     1,
     [Determine the zeros, extrema and points of inflection of the
-      graph of $f$. #emph[(Answered last year: zeros at $0$ (double)
-      and $6$; minimum $(0, 0)$; maximum $(4, 16/3)$; inflection
-      $(2, 8/3)$.)]],
+      graph of $f$.],
     [Calculate the area enclosed by the graph of $f$ and the
       $x$\u{2011}axis in the first quadrant.],
     [A vertical stripe of width $1$ is placed somewhere between the
@@ -318,14 +311,18 @@
     1,
     [Quoted in the question.],
     [The graph is above the axis between $0$ and $6$:
-      $ integral_0^6 (x^2 - 1/6 x^3) dif x
-        = [1/3 x^3 - 1/24 x^4]_0^6 = 72 - 54 = 18. $],
+      $
+        integral_0^6 (x^2 - 1/6 x^3) dif x
+        = [1/3 x^3 - 1/24 x^4]_0^6 = 72 - 54 = 18.
+      $],
     [Let the stripe run from $t$ to $t + 1$, so
       $ A(t) = integral_t^(t + 1) f(x) dif x. $
       By the fundamental theorem, $A'(t) = f(t + 1) - f(t)$, and
       setting this to zero:
-      $ (2 t + 1) - ((3 t^2 + 3 t + 1)) / 6 = 0
-        quad ==> quad 3 t^2 - 9 t - 5 = 0, $
+      $
+        (2 t + 1) - ((3 t^2 + 3 t + 1)) / 6 = 0
+        quad ==> quad 3 t^2 - 9 t - 5 = 0,
+      $
       giving $t = (9 + sqrt(141)) slash 6 approx 3.479$ (the other
       root is negative and lies outside the interval). So the stripe
       runs from $x approx 3.479$ to $x approx 4.479$, with maximal
@@ -357,8 +354,7 @@
   #auto-parts(
     1,
     [Determine every tangent to the curve passing through
-      $P = (1, 9)$. #emph[(Answered last year: exactly one, namely
-      $y = 9 x$.)]],
+      $P = (1, 9)$.],
     [The triangle formed by the coordinate axes and the tangent to $f$
       at its point of inflection is divided into two parts by the
       curve. Calculate the ratio of those two parts.],
@@ -381,9 +377,11 @@
 
       The lower part is bounded by the curve up to $x = 2$ and by the
       tangent from there to $8/3$:
-      $ integral_0^2 (x^3 - 6 x^2 + 9 x) dif x
+      $
+        integral_0^2 (x^3 - 6 x^2 + 9 x) dif x
         + integral_2^(8/3) (-3 x + 8) dif x
-        = 6 + 2/3 = 20/3. $
+        = 6 + 2/3 = 20/3.
+      $
       The upper part is $32/3 - 20/3 = 4$, so the ratio is
       $ 20/3 : 4 = 5 : 3. $],
   )
@@ -396,7 +394,7 @@
   #auto-parts(
     1,
     [Write an equation for the line tangent to the graph of $f$ at
-      $x = 1/2$. #emph[(Answered last year: $y = 6 x - 2$.)]],
+      $x = 1/2$.],
     [Calculate the area of $R$.],
     [Calculate the volume of the solid generated when $R$ is rotated
       about the $x$\u{2011}axis.],
@@ -408,12 +406,16 @@
     [The curves meet where $8 x^3 = sin(pi x)$: at $x = 0$ and at
       $x = 1/2$, since $8 dot 1/8 = 1$ and $sin(pi/2) = 1$. Between
       them the sine is above:
-      $ A = integral_0^(1/2) (sin(pi x) - 8 x^3) dif x
+      $
+        A = integral_0^(1/2) (sin(pi x) - 8 x^3) dif x
         = [-(cos(pi x))/pi - 2 x^4]_0^(1/2)
-        = 1/pi - 1/8 approx 0.193. $],
+        = 1/pi - 1/8 approx 0.193.
+      $],
     [The washer formula, with the sine outer:
-      $ V = pi integral_0^(1/2) (sin^2(pi x) - 64 x^6) dif x
-        = pi dot (1/4 - 1/14) = (5 pi)/28 approx 0.561. $],
+      $
+        V = pi integral_0^(1/2) (sin^2(pi x) - 64 x^6) dif x
+        = pi dot (1/4 - 1/14) = (5 pi)/28 approx 0.561.
+      $],
   )
 ]
 
@@ -457,20 +459,26 @@
     1,
     [Zeros at $x = 0$ and $x = a$ (double), with $f gt.eq 0$ between
       them. Expanding and integrating,
-      $ A(a) = integral_0^a (x^3 - 2 a x^2 + a^2 x) dif x
-        = a^4 dot (1/4 - 2/3 + 1/2) = a^4/12. $
+      $
+        A(a) = integral_0^a (x^3 - 2 a x^2 + a^2 x) dif x
+        = a^4 dot (1/4 - 2/3 + 1/2) = a^4/12.
+      $
       Setting $a^4 slash 12 = 108$ gives $a^4 = 1296$, so
       $a = 6$.],
     [Subtracting gives
       $f - g = (1 - a) dot (x^2 slash a - a)$, which vanishes
       at $x = plus.minus a$ and is negative between them. So
-      $ A(a) = (1 - a) integral_(-a)^a (a - x^2/a) dif x
-        = 4/3 a^2 dot (1 - a). $
+      $
+        A(a) = (1 - a) integral_(-a)^a (a - x^2/a) dif x
+        = 4/3 a^2 dot (1 - a).
+      $
       Maximizing $a^2 - a^3$ gives $2 a - 3 a^2 = 0$, so
       $a = 2/3$ — which lies in the permitted range.],
     [The zeros in the first quadrant are $x = 0$ and $x = sqrt(a)$:
-      $ A(a) = 1/(a - 3) integral_0^(sqrt(a)) (a x - x^3) dif x
-        = a^2 / (4 dot (a - 3)). $
+      $
+        A(a) = 1/(a - 3) integral_0^(sqrt(a)) (a x - x^3) dif x
+        = a^2 / (4 dot (a - 3)).
+      $
       Differentiating, the numerator of $A'$ is $a^2 - 6 a$, which
       vanishes at $a = 6$ (the root $a = 0$ is outside the domain).
       So $a = 6$.],
